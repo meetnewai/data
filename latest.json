@@ -5,7 +5,7 @@
  "description": "AI tools, AI games, MCP servers and agent skills listed on MeetNewAI, each checked on its official site. domain is null when the official site lives under a path.",
  "homepage": "https://meetnewai.com",
  "count": 521,
- "generatedAt": "2026-11-16T09:49:00.236Z",
+ "generatedAt": "2026-11-23T10:49:38.663Z",
  "items": [
   {
    "slug": "perplexity",
@@ -15,7 +15,7 @@
    "categoryName": "AI research tools",
    "url": "https://perplexity.ai",
    "domain": "perplexity.ai",
-   "pricing": "Free plan available",
+   "pricing": "Free",
    "tags": [
     "Research",
     "Search",
@@ -24,7 +24,7 @@
    ],
    "listingUrl": "https://meetnewai.com/products/perplexity",
    "listingUrlZh": "https://meetnewai.com/zh/products/perplexity",
-   "verified": "2026-11-15"
+   "verified": "2026-11-22"
   },
   {
    "slug": "cursor",
@@ -43,7 +43,7 @@
    ],
    "listingUrl": "https://meetnewai.com/products/cursor",
    "listingUrlZh": "https://meetnewai.com/zh/products/cursor",
-   "verified": "2026-11-16"
+   "verified": "2026-11-22"
   },
   {
    "slug": "gamma",
@@ -61,7 +61,7 @@
    ],
    "listingUrl": "https://meetnewai.com/products/gamma",
    "listingUrlZh": "https://meetnewai.com/zh/products/gamma",
-   "verified": "2026-11-14"
+   "verified": "2026-11-23"
   },
   {
    "slug": "notebooklm",
