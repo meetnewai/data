@@ -4,8 +4,8 @@
  "provider": "meetnewai",
  "description": "AI tools, AI games, MCP servers and agent skills listed on MeetNewAI, each checked on its official site. domain is null when the official site lives under a path.",
  "homepage": "https://meetnewai.com",
- "count": 521,
- "generatedAt": "2026-11-23T10:49:38.663Z",
+ "count": 523,
+ "generatedAt": "2026-11-30T11:41:05.367Z",
  "items": [
   {
    "slug": "perplexity",
@@ -24,7 +24,7 @@
    ],
    "listingUrl": "https://meetnewai.com/products/perplexity",
    "listingUrlZh": "https://meetnewai.com/zh/products/perplexity",
-   "verified": "2026-11-22"
+   "verified": "2026-11-29"
   },
   {
    "slug": "cursor",
@@ -43,7 +43,7 @@
    ],
    "listingUrl": "https://meetnewai.com/products/cursor",
    "listingUrlZh": "https://meetnewai.com/zh/products/cursor",
-   "verified": "2026-11-22"
+   "verified": "2026-11-30"
   },
   {
    "slug": "gamma",
@@ -71,7 +71,7 @@
    "categoryName": "AI study tools",
    "url": "https://notebook.google",
    "domain": "notebook.google",
-   "pricing": "Free plan available",
+   "pricing": "Free to start",
    "tags": [
     "Research",
     "Study",
@@ -79,7 +79,7 @@
    ],
    "listingUrl": "https://meetnewai.com/products/notebooklm",
    "listingUrlZh": "https://meetnewai.com/zh/products/notebooklm",
-   "verified": "2026-11-11"
+   "verified": "2026-10-12"
   },
   {
    "slug": "little-prince",
@@ -9528,6 +9528,44 @@
    "listingUrl": "https://meetnewai.com/games/scroobly",
    "listingUrlZh": "https://meetnewai.com/zh/games/scroobly",
    "verified": "2026-11-11"
+  },
+  {
+   "slug": "offmedian",
+   "name": "OffMedian",
+   "kind": "product",
+   "category": "ai-marketing",
+   "categoryName": "AI marketing and SEO",
+   "url": "https://offmedian.com/",
+   "domain": "offmedian.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Social media",
+    "Creators",
+    "Analysis",
+    "MCP"
+   ],
+   "listingUrl": "https://meetnewai.com/products/offmedian",
+   "listingUrlZh": "https://meetnewai.com/zh/products/offmedian",
+   "verified": "2026-11-27"
+  },
+  {
+   "slug": "offmedian-mcp",
+   "name": "OffMedian MCP",
+   "kind": "mcp",
+   "category": "mcp-web",
+   "categoryName": "Web, search and browser MCP servers",
+   "url": "https://offmedian.com/agent",
+   "domain": null,
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "MCP",
+    "Social media",
+    "Research",
+    "API"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/offmedian-mcp",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/offmedian-mcp",
+   "verified": "2026-11-27"
   }
  ]
 }
