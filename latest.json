@@ -4,8 +4,8 @@
  "provider": "meetnewai",
  "description": "AI tools, AI games, MCP servers and agent skills listed on MeetNewAI, each checked on its official site. domain is null when the official site lives under a path.",
  "homepage": "https://meetnewai.com",
- "count": 523,
- "generatedAt": "2026-11-30T11:41:05.367Z",
+ "count": 526,
+ "generatedAt": "2026-12-07T11:38:18.325Z",
  "items": [
   {
    "slug": "perplexity",
@@ -24,7 +24,7 @@
    ],
    "listingUrl": "https://meetnewai.com/products/perplexity",
    "listingUrlZh": "https://meetnewai.com/zh/products/perplexity",
-   "verified": "2026-11-29"
+   "verified": "2026-12-05"
   },
   {
    "slug": "cursor",
@@ -43,7 +43,7 @@
    ],
    "listingUrl": "https://meetnewai.com/products/cursor",
    "listingUrlZh": "https://meetnewai.com/zh/products/cursor",
-   "verified": "2026-11-30"
+   "verified": "2026-12-06"
   },
   {
    "slug": "gamma",
@@ -61,7 +61,7 @@
    ],
    "listingUrl": "https://meetnewai.com/products/gamma",
    "listingUrlZh": "https://meetnewai.com/zh/products/gamma",
-   "verified": "2026-11-23"
+   "verified": "2026-12-04"
   },
   {
    "slug": "notebooklm",
@@ -9566,6 +9566,63 @@
    "listingUrl": "https://meetnewai.com/mcp/offmedian-mcp",
    "listingUrlZh": "https://meetnewai.com/zh/mcp/offmedian-mcp",
    "verified": "2026-11-27"
+  },
+  {
+   "slug": "keina",
+   "name": "Keina",
+   "kind": "product",
+   "category": "ai-marketing",
+   "categoryName": "AI marketing and SEO",
+   "url": "https://keina.app/",
+   "domain": "keina.app",
+   "pricing": "See the official price",
+   "tags": [
+    "Marketing",
+    "Social media",
+    "Agent",
+    "MCP"
+   ],
+   "listingUrl": "https://meetnewai.com/products/keina",
+   "listingUrlZh": "https://meetnewai.com/zh/products/keina",
+   "verified": "2026-12-02"
+  },
+  {
+   "slug": "moordeck",
+   "name": "Moordeck",
+   "kind": "product",
+   "category": "ai-browsers",
+   "categoryName": "AI browsers",
+   "url": "https://moordeck.com/",
+   "domain": "moordeck.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Browser",
+    "Agent",
+    "MCP",
+    "Privacy"
+   ],
+   "listingUrl": "https://meetnewai.com/products/moordeck",
+   "listingUrlZh": "https://meetnewai.com/zh/products/moordeck",
+   "verified": "2026-12-02"
+  },
+  {
+   "slug": "moordeck-skill",
+   "name": "Moordeck browser & agent runtime skill",
+   "kind": "skill",
+   "category": "skill-development",
+   "categoryName": "Development skills",
+   "url": "https://moordeck.com/skill.md",
+   "domain": null,
+   "pricing": "Free",
+   "tags": [
+    "Skill",
+    "Browser",
+    "Agent",
+    "MCP"
+   ],
+   "listingUrl": "https://meetnewai.com/skills/moordeck-skill",
+   "listingUrlZh": "https://meetnewai.com/zh/skills/moordeck-skill",
+   "verified": "2026-12-02"
   }
  ]
 }
