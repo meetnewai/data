@@ -4,8 +4,8 @@
  "provider": "meetnewai",
  "description": "AI tools, AI games, MCP servers and agent skills listed on MeetNewAI, each checked on its official site. domain is null when the official site lives under a path.",
  "homepage": "https://meetnewai.com",
- "count": 526,
- "generatedAt": "2026-12-07T11:38:18.325Z",
+ "count": 607,
+ "generatedAt": "2026-12-14T17:30:16.397Z",
  "items": [
   {
    "slug": "perplexity",
@@ -24,7 +24,7 @@
    ],
    "listingUrl": "https://meetnewai.com/products/perplexity",
    "listingUrlZh": "https://meetnewai.com/zh/products/perplexity",
-   "verified": "2026-12-05"
+   "verified": "2026-12-14"
   },
   {
    "slug": "cursor",
@@ -43,7 +43,7 @@
    ],
    "listingUrl": "https://meetnewai.com/products/cursor",
    "listingUrlZh": "https://meetnewai.com/zh/products/cursor",
-   "verified": "2026-12-06"
+   "verified": "2026-12-15"
   },
   {
    "slug": "gamma",
@@ -61,7 +61,7 @@
    ],
    "listingUrl": "https://meetnewai.com/products/gamma",
    "listingUrlZh": "https://meetnewai.com/zh/products/gamma",
-   "verified": "2026-12-04"
+   "verified": "2026-12-13"
   },
   {
    "slug": "notebooklm",
@@ -9623,6 +9623,1384 @@
    "listingUrl": "https://meetnewai.com/skills/moordeck-skill",
    "listingUrlZh": "https://meetnewai.com/zh/skills/moordeck-skill",
    "verified": "2026-12-02"
+  },
+  {
+   "slug": "twitterapi-io-mcp-server",
+   "name": "TwitterAPI.io MCP Server",
+   "kind": "mcp",
+   "category": "mcp-web",
+   "categoryName": "Web, search and browser MCP servers",
+   "url": "https://twitterapi.io/twitter-mcp-server",
+   "domain": null,
+   "pricing": "Paid plans",
+   "tags": [
+    "MCP",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/twitterapi-io-mcp-server",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/twitterapi-io-mcp-server",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "vectoree",
+   "name": "Vectoree",
+   "kind": "product",
+   "category": "ai-coding",
+   "categoryName": "AI tools for coding",
+   "url": "https://vectoree.ai/",
+   "domain": "vectoree.ai",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Coding",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/products/vectoree",
+   "listingUrlZh": "https://meetnewai.com/zh/products/vectoree",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "hol-guard",
+   "name": "HOL Guard",
+   "kind": "product",
+   "category": "ai-coding",
+   "categoryName": "AI tools for coding",
+   "url": "https://hol.org/guard",
+   "domain": null,
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Coding",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/products/hol-guard",
+   "listingUrlZh": "https://meetnewai.com/zh/products/hol-guard",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "image-to-prompt",
+   "name": "Image to Prompt",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://image-to-prompt.org/",
+   "domain": "image-to-prompt.org",
+   "pricing": "Free trial",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/image-to-prompt",
+   "listingUrlZh": "https://meetnewai.com/zh/products/image-to-prompt",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "menlo-insurance-mcp",
+   "name": "Menlo Insurance MCP",
+   "kind": "mcp",
+   "category": "mcp-data",
+   "categoryName": "Database MCP servers",
+   "url": "https://www.menloinsurance.com/ai-assistants",
+   "domain": null,
+   "pricing": "Free",
+   "tags": [
+    "MCP",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/menlo-insurance-mcp",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/menlo-insurance-mcp",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "hutchdb",
+   "name": "HutchDB",
+   "kind": "mcp",
+   "category": "mcp-data",
+   "categoryName": "Database MCP servers",
+   "url": "https://hutchdb.com/",
+   "domain": "hutchdb.com",
+   "pricing": "Open source",
+   "tags": [
+    "MCP",
+    "Developer tools",
+    "Open source"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/hutchdb",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/hutchdb",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "ozil-ai",
+   "name": "Ozil AI",
+   "kind": "product",
+   "category": "ai-video",
+   "categoryName": "AI video tools",
+   "url": "https://ozilai.co/",
+   "domain": "ozilai.co",
+   "pricing": "Paid plans",
+   "tags": [
+    "Video",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/ozil-ai",
+   "listingUrlZh": "https://meetnewai.com/zh/products/ozil-ai",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "soldfetch",
+   "name": "SoldFetch",
+   "kind": "mcp",
+   "category": "mcp-data",
+   "categoryName": "Database MCP servers",
+   "url": "https://soldfetch.com/",
+   "domain": "soldfetch.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "MCP",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/soldfetch",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/soldfetch",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "audio-ai-studio",
+   "name": "Audio AI Studio",
+   "kind": "product",
+   "category": "voice-tts",
+   "categoryName": "AI voice generator",
+   "url": "https://audioaistudio.com/",
+   "domain": "audioaistudio.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Audio",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/audio-ai-studio",
+   "listingUrlZh": "https://meetnewai.com/zh/products/audio-ai-studio",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "bully-crypto-agent",
+   "name": "BULLY Crypto Agent",
+   "kind": "product",
+   "category": "ai-coding",
+   "categoryName": "AI tools for coding",
+   "url": "https://abullycoin.com/crypto-agent",
+   "domain": null,
+   "pricing": "Free",
+   "tags": [
+    "Coding",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/products/bully-crypto-agent",
+   "listingUrlZh": "https://meetnewai.com/zh/products/bully-crypto-agent",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "whimkid",
+   "name": "WhimKid",
+   "kind": "product",
+   "category": "ai-video",
+   "categoryName": "AI video tools",
+   "url": "https://whimkid.com/",
+   "domain": "whimkid.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Video",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/whimkid",
+   "listingUrlZh": "https://meetnewai.com/zh/products/whimkid",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "nicevoice",
+   "name": "NiceVoice",
+   "kind": "product",
+   "category": "voice-tts",
+   "categoryName": "AI voice generator",
+   "url": "https://nicevoice.org/ai-voice-cloning/",
+   "domain": null,
+   "pricing": "Free",
+   "tags": [
+    "Audio",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/nicevoice",
+   "listingUrlZh": "https://meetnewai.com/zh/products/nicevoice",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "tencent-rtc-conversational-ai",
+   "name": "Tencent RTC Conversational AI",
+   "kind": "product",
+   "category": "voice-tts",
+   "categoryName": "AI voice generator",
+   "url": "https://trtc.io/solutions/conversational-ai",
+   "domain": null,
+   "pricing": "Free trial",
+   "tags": [
+    "Audio",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/tencent-rtc-conversational-ai",
+   "listingUrlZh": "https://meetnewai.com/zh/products/tencent-rtc-conversational-ai",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "ai-transcribe",
+   "name": "AI Transcribe",
+   "kind": "product",
+   "category": "ai-video",
+   "categoryName": "AI video tools",
+   "url": "https://aitranscribe.net/",
+   "domain": "aitranscribe.net",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Video",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/ai-transcribe",
+   "listingUrlZh": "https://meetnewai.com/zh/products/ai-transcribe",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "fluxtail",
+   "name": "Fluxtail",
+   "kind": "mcp",
+   "category": "mcp-web",
+   "categoryName": "Web, search and browser MCP servers",
+   "url": "https://fluxtail.io/",
+   "domain": "fluxtail.io",
+   "pricing": "Free trial",
+   "tags": [
+    "MCP",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/fluxtail",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/fluxtail",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "idphotopix",
+   "name": "IDPhotoPix",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://idphotopix.com/en-us",
+   "domain": null,
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/idphotopix",
+   "listingUrlZh": "https://meetnewai.com/zh/products/idphotopix",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "linkorva",
+   "name": "Linkorva",
+   "kind": "product",
+   "category": "ai-writing",
+   "categoryName": "AI writing assistant",
+   "url": "https://linkorva.com/",
+   "domain": "linkorva.com",
+   "pricing": "Paid plans",
+   "tags": [
+    "Writing",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/linkorva",
+   "listingUrlZh": "https://meetnewai.com/zh/products/linkorva",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "amazon-kdp-book-cover-generator",
+   "name": "Amazon KDP Book Cover Generator",
+   "kind": "product",
+   "category": "ui-ux",
+   "categoryName": "UI design",
+   "url": "https://bookcoverai.xyz/kdp-book-cover-generator",
+   "domain": null,
+   "pricing": "Paid plans",
+   "tags": [
+    "Design",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/amazon-kdp-book-cover-generator",
+   "listingUrlZh": "https://meetnewai.com/zh/products/amazon-kdp-book-cover-generator",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "opus-55-video",
+   "name": "Opus 55 Video",
+   "kind": "product",
+   "category": "ai-coding",
+   "categoryName": "AI tools for coding",
+   "url": "https://opus55video.com/",
+   "domain": "opus55video.com",
+   "pricing": "Paid plans",
+   "tags": [
+    "Coding",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/products/opus-55-video",
+   "listingUrlZh": "https://meetnewai.com/zh/products/opus-55-video",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "distinctful-mcp",
+   "name": "Distinctful MCP",
+   "kind": "mcp",
+   "category": "mcp-web",
+   "categoryName": "Web, search and browser MCP servers",
+   "url": "https://www.distinctful.com/mcp",
+   "domain": null,
+   "pricing": "Paid plans",
+   "tags": [
+    "MCP",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/distinctful-mcp",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/distinctful-mcp",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "pixbloom",
+   "name": "PixBloom",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://pixbloom.org/en?utm_source=meetnewai",
+   "domain": null,
+   "pricing": "Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/pixbloom",
+   "listingUrlZh": "https://meetnewai.com/zh/products/pixbloom",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "astrofling-ai-guided-astrology-and-birth-chart-art",
+   "name": "Astrofling — AI-guided astrology and birth chart art",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://api.astrofling.ai/join?source=b0a19142-6e98-4469-a337-e2e3dd1f091c&utm_source=meetnewai&utm_medium=organic&utm_campaign=round-2&gc_ref=wbUhhohL&ref=wbUhhohL",
+   "domain": null,
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/astrofling-ai-guided-astrology-and-birth-chart-art",
+   "listingUrlZh": "https://meetnewai.com/zh/products/astrofling-ai-guided-astrology-and-birth-chart-art",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "sheru-bhai-ai",
+   "name": "Sheru Bhai AI",
+   "kind": "product",
+   "category": "ai-video",
+   "categoryName": "AI video tools",
+   "url": "https://sheru-bhai.com/",
+   "domain": "sheru-bhai.com",
+   "pricing": "Paid plans",
+   "tags": [
+    "Video",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/sheru-bhai-ai",
+   "listingUrlZh": "https://meetnewai.com/zh/products/sheru-bhai-ai",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "easi-run",
+   "name": "easi.run",
+   "kind": "mcp",
+   "category": "mcp-web",
+   "categoryName": "Web, search and browser MCP servers",
+   "url": "https://easi.run/",
+   "domain": "easi.run",
+   "pricing": "Free",
+   "tags": [
+    "MCP",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/easi-run",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/easi-run",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "youtranscripts",
+   "name": "YouTranscripts",
+   "kind": "product",
+   "category": "ai-video",
+   "categoryName": "AI video tools",
+   "url": "https://www.youtranscripts.com/",
+   "domain": "youtranscripts.com",
+   "pricing": "Free",
+   "tags": [
+    "Video",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/youtranscripts",
+   "listingUrlZh": "https://meetnewai.com/zh/products/youtranscripts",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "faceglade",
+   "name": "faceglade",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://faceglade.com/",
+   "domain": "faceglade.com",
+   "pricing": "Free",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/faceglade",
+   "listingUrlZh": "https://meetnewai.com/zh/products/faceglade",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "facerater",
+   "name": "FaceRater",
+   "kind": "product",
+   "category": "personal-assistants",
+   "categoryName": "AI assistant",
+   "url": "https://facerater.io/",
+   "domain": "facerater.io",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "AI",
+    "Efficiency"
+   ],
+   "listingUrl": "https://meetnewai.com/products/facerater",
+   "listingUrlZh": "https://meetnewai.com/zh/products/facerater",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "remixthatphoto",
+   "name": "RemixThatPhoto",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://remixthatphoto.com/",
+   "domain": "remixthatphoto.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/remixthatphoto",
+   "listingUrlZh": "https://meetnewai.com/zh/products/remixthatphoto",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "design-os-studio-mcp-designos-mcp",
+   "name": "DESIGN:OS Studio MCP (designos-mcp)",
+   "kind": "mcp",
+   "category": "mcp-developer",
+   "categoryName": "Developer MCP servers",
+   "url": "https://jangtrinh.github.io/design-os-studio/",
+   "domain": null,
+   "pricing": "Free",
+   "tags": [
+    "MCP",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/design-os-studio-mcp-designos-mcp",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/design-os-studio-mcp-designos-mcp",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "ledgo-crm",
+   "name": "Ledgo CRM",
+   "kind": "product",
+   "category": "ai-agents",
+   "categoryName": "AI agents",
+   "url": "https://ledgo.io/",
+   "domain": "ledgo.io",
+   "pricing": "Free trial",
+   "tags": [
+    "Agent",
+    "Automation"
+   ],
+   "listingUrl": "https://meetnewai.com/products/ledgo-crm",
+   "listingUrlZh": "https://meetnewai.com/zh/products/ledgo-crm",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "gifgenerator",
+   "name": "GIFGenerator",
+   "kind": "product",
+   "category": "ai-video",
+   "categoryName": "AI video tools",
+   "url": "https://gifgenerator.app/",
+   "domain": "gifgenerator.app",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Video",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/gifgenerator",
+   "listingUrlZh": "https://meetnewai.com/zh/products/gifgenerator",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "outstanding-tiny-desk",
+   "name": "Outstanding Tiny Desk",
+   "kind": "product",
+   "category": "ai-video",
+   "categoryName": "AI video tools",
+   "url": "https://outstanding-tiny-desk.app/?utm_source=meetnewai.com&utm_medium=referral&utm_campaign=directory",
+   "domain": "outstanding-tiny-desk.app",
+   "pricing": "Paid plans",
+   "tags": [
+    "Video",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/outstanding-tiny-desk",
+   "listingUrlZh": "https://meetnewai.com/zh/products/outstanding-tiny-desk",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "google-search-api-flashdata",
+   "name": "Google Search API — FlashData",
+   "kind": "product",
+   "category": "ai-coding",
+   "categoryName": "AI tools for coding",
+   "url": "https://flashdata.dev/products/google-search",
+   "domain": null,
+   "pricing": "Free trial",
+   "tags": [
+    "Coding",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/products/google-search-api-flashdata",
+   "listingUrlZh": "https://meetnewai.com/zh/products/google-search-api-flashdata",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "flashdata-mcp-server",
+   "name": "FlashData MCP Server",
+   "kind": "mcp",
+   "category": "mcp-web",
+   "categoryName": "Web, search and browser MCP servers",
+   "url": "https://github.com/flashdatadev/flashdata-mcp",
+   "domain": null,
+   "pricing": "Free trial",
+   "tags": [
+    "MCP",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/flashdata-mcp-server",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/flashdata-mcp-server",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "flashdata-agent-skills",
+   "name": "FlashData Agent Skills",
+   "kind": "skill",
+   "category": "skill-development",
+   "categoryName": "Development skills",
+   "url": "https://github.com/flashdatadev/flashdata-skills",
+   "domain": null,
+   "pricing": "Free trial",
+   "tags": [
+    "Skill",
+    "Agent"
+   ],
+   "listingUrl": "https://meetnewai.com/skills/flashdata-agent-skills",
+   "listingUrlZh": "https://meetnewai.com/zh/skills/flashdata-agent-skills",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "hokuhost-domains-mcp",
+   "name": "HokuHost Domains MCP",
+   "kind": "mcp",
+   "category": "mcp-web",
+   "categoryName": "Web, search and browser MCP servers",
+   "url": "https://www.hokuhost.com/",
+   "domain": "hokuhost.com",
+   "pricing": "Paid plans",
+   "tags": [
+    "MCP",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/hokuhost-domains-mcp",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/hokuhost-domains-mcp",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "dataxapi",
+   "name": "DataXAPI",
+   "kind": "mcp",
+   "category": "mcp-data",
+   "categoryName": "Database MCP servers",
+   "url": "https://dataxapi.com/",
+   "domain": "dataxapi.com",
+   "pricing": "Free trial",
+   "tags": [
+    "MCP",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/dataxapi",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/dataxapi",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "vocal-separator",
+   "name": "Vocal Separator",
+   "kind": "product",
+   "category": "voice-tts",
+   "categoryName": "AI voice generator",
+   "url": "https://vocalseparator.com/",
+   "domain": "vocalseparator.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Audio",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/vocal-separator",
+   "listingUrlZh": "https://meetnewai.com/zh/products/vocal-separator",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "videopudding",
+   "name": "VideoPudding",
+   "kind": "product",
+   "category": "ai-video",
+   "categoryName": "AI video tools",
+   "url": "https://videopudding.com/?ref=meetnewai",
+   "domain": "videopudding.com",
+   "pricing": "Paid plans",
+   "tags": [
+    "Video",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/videopudding",
+   "listingUrlZh": "https://meetnewai.com/zh/products/videopudding",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "offerku",
+   "name": "OfferKu",
+   "kind": "product",
+   "category": "presentations",
+   "categoryName": "AI presentations",
+   "url": "https://chanpinjingli.org/en?ref=meetnewai",
+   "domain": null,
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Presentations",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/offerku",
+   "listingUrlZh": "https://meetnewai.com/zh/products/offerku",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "flyppt",
+   "name": "FlyPPT",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://www.flyppt.com/en/solutions/pitch-deck?ref=meetnewai",
+   "domain": null,
+   "pricing": "Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/flyppt",
+   "listingUrlZh": "https://meetnewai.com/zh/products/flyppt",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "gifbunny",
+   "name": "GifBunny",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://gifbunny.com/",
+   "domain": "gifbunny.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/gifbunny",
+   "listingUrlZh": "https://meetnewai.com/zh/products/gifbunny",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "the-oc-maker",
+   "name": "The OC Maker",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://theocmaker.com/",
+   "domain": "theocmaker.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/the-oc-maker",
+   "listingUrlZh": "https://meetnewai.com/zh/products/the-oc-maker",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "textfromreel",
+   "name": "TextFromReel",
+   "kind": "product",
+   "category": "ai-video",
+   "categoryName": "AI video tools",
+   "url": "https://textfromreel.com/",
+   "domain": "textfromreel.com",
+   "pricing": "See the official price",
+   "tags": [
+    "Video",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/textfromreel",
+   "listingUrlZh": "https://meetnewai.com/zh/products/textfromreel",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "folio-labs",
+   "name": "Folio Labs",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://foliolabs.design/",
+   "domain": "foliolabs.design",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/folio-labs",
+   "listingUrlZh": "https://meetnewai.com/zh/products/folio-labs",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "bulkimg",
+   "name": "bulkimg",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://bulkimg.ai/",
+   "domain": "bulkimg.ai",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/bulkimg",
+   "listingUrlZh": "https://meetnewai.com/zh/products/bulkimg",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "openmicrodrama",
+   "name": "OpenMicroDrama",
+   "kind": "product",
+   "category": "ai-coding",
+   "categoryName": "AI tools for coding",
+   "url": "https://openmicrodrama.com/",
+   "domain": "openmicrodrama.com",
+   "pricing": "Free",
+   "tags": [
+    "Coding",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/products/openmicrodrama",
+   "listingUrlZh": "https://meetnewai.com/zh/products/openmicrodrama",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "perq",
+   "name": "Perq",
+   "kind": "product",
+   "category": "ai-coding",
+   "categoryName": "AI tools for coding",
+   "url": "https://perq.sh/",
+   "domain": "perq.sh",
+   "pricing": "Free",
+   "tags": [
+    "Coding",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/products/perq",
+   "listingUrlZh": "https://meetnewai.com/zh/products/perq",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "new-year-ai-video",
+   "name": "New Year AI Video",
+   "kind": "product",
+   "category": "ai-video",
+   "categoryName": "AI video tools",
+   "url": "https://newyearaivideo.com/new-year-2027-ai-video?utm_source=meetnewai",
+   "domain": null,
+   "pricing": "Paid plans",
+   "tags": [
+    "Video",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/new-year-ai-video",
+   "listingUrlZh": "https://meetnewai.com/zh/products/new-year-ai-video",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "siftingio-market-data-mcp",
+   "name": "SiftingIO Market Data MCP",
+   "kind": "mcp",
+   "category": "mcp-data",
+   "categoryName": "Database MCP servers",
+   "url": "https://sifting.io/integrations/mcp",
+   "domain": null,
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "MCP",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/siftingio-market-data-mcp",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/siftingio-market-data-mcp",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "facescorelab",
+   "name": "FaceScoreLab",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://facescorelab.com/",
+   "domain": "facescorelab.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/facescorelab",
+   "listingUrlZh": "https://meetnewai.com/zh/products/facescorelab",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "socialtoai",
+   "name": "SocialToAI",
+   "kind": "mcp",
+   "category": "mcp-web",
+   "categoryName": "Web, search and browser MCP servers",
+   "url": "https://socialtoai.com/",
+   "domain": "socialtoai.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "MCP",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/socialtoai",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/socialtoai",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "isthisimageai",
+   "name": "IsThisImageAI",
+   "kind": "product",
+   "category": "ai-coding",
+   "categoryName": "AI tools for coding",
+   "url": "https://isthisimageai.io/",
+   "domain": "isthisimageai.io",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Coding",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/products/isthisimageai",
+   "listingUrlZh": "https://meetnewai.com/zh/products/isthisimageai",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "face-analysis",
+   "name": "Face Analysis",
+   "kind": "product",
+   "category": "study-tools",
+   "categoryName": "AI study tools",
+   "url": "https://faceanalysis.app/",
+   "domain": "faceanalysis.app",
+   "pricing": "Free",
+   "tags": [
+    "Study",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/face-analysis",
+   "listingUrlZh": "https://meetnewai.com/zh/products/face-analysis",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "tikscript",
+   "name": "Tikscript",
+   "kind": "product",
+   "category": "ai-video",
+   "categoryName": "AI video tools",
+   "url": "https://tikscript.dev/",
+   "domain": "tikscript.dev",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Video",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/tikscript",
+   "listingUrlZh": "https://meetnewai.com/zh/products/tikscript",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "ombak",
+   "name": "Ombak",
+   "kind": "product",
+   "category": "ai-video",
+   "categoryName": "AI video tools",
+   "url": "https://ombak.ai/",
+   "domain": "ombak.ai",
+   "pricing": "Paid plans",
+   "tags": [
+    "Video",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/ombak",
+   "listingUrlZh": "https://meetnewai.com/zh/products/ombak",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "what-will-my-baby-look-like-ai",
+   "name": "What Will My Baby Look Like AI",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://whatwillmybabylooklikeai.com/",
+   "domain": "whatwillmybabylooklikeai.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/what-will-my-baby-look-like-ai",
+   "listingUrlZh": "https://meetnewai.com/zh/products/what-will-my-baby-look-like-ai",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "evaluo",
+   "name": "evaluo",
+   "kind": "product",
+   "category": "study-tools",
+   "categoryName": "AI study tools",
+   "url": "https://evaluoapp.com/",
+   "domain": "evaluoapp.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Study",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/evaluo",
+   "listingUrlZh": "https://meetnewai.com/zh/products/evaluo",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "pictura",
+   "name": "Pictura",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://chatgptpicture.com/tools/white-background",
+   "domain": null,
+   "pricing": "See the official price",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/pictura",
+   "listingUrlZh": "https://meetnewai.com/zh/products/pictura",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "vocalremoverapp",
+   "name": "VocalRemoverApp",
+   "kind": "product",
+   "category": "voice-tts",
+   "categoryName": "AI voice generator",
+   "url": "https://vocalremoverapp.com/?utm_source=meetnewai.com&utm_medium=referral&utm_campaign=directory",
+   "domain": "vocalremoverapp.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Audio",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/vocalremoverapp",
+   "listingUrlZh": "https://meetnewai.com/zh/products/vocalremoverapp",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "virtual-staging-maker",
+   "name": "Virtual Staging Maker",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://virtualstagingmaker.com/",
+   "domain": "virtualstagingmaker.com",
+   "pricing": "See the official price",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/virtual-staging-maker",
+   "listingUrlZh": "https://meetnewai.com/zh/products/virtual-staging-maker",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "supernatural",
+   "name": "Supernatural",
+   "kind": "product",
+   "category": "ai-coding",
+   "categoryName": "AI tools for coding",
+   "url": "https://supernatural.sh/",
+   "domain": "supernatural.sh",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Coding",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/products/supernatural",
+   "listingUrlZh": "https://meetnewai.com/zh/products/supernatural",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "burncaps",
+   "name": "Burncaps",
+   "kind": "product",
+   "category": "ai-video",
+   "categoryName": "AI video tools",
+   "url": "https://burncaps.app/",
+   "domain": "burncaps.app",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Video",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/burncaps",
+   "listingUrlZh": "https://meetnewai.com/zh/products/burncaps",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "xxapi",
+   "name": "xxapi",
+   "kind": "product",
+   "category": "ai-coding",
+   "categoryName": "AI tools for coding",
+   "url": "https://xxapi.ai/",
+   "domain": "xxapi.ai",
+   "pricing": "Paid plans",
+   "tags": [
+    "Coding",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/products/xxapi",
+   "listingUrlZh": "https://meetnewai.com/zh/products/xxapi",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "producer-tag-generator",
+   "name": "Producer Tag Generator",
+   "kind": "product",
+   "category": "voice-tts",
+   "categoryName": "AI voice generator",
+   "url": "https://producertaggenerator.com/?utm_source=meetnewai.com&utm_medium=directory&utm_campaign=rotation",
+   "domain": "producertaggenerator.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Audio",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/producer-tag-generator",
+   "listingUrlZh": "https://meetnewai.com/zh/products/producer-tag-generator",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "tesla-wrap-gallery",
+   "name": "Tesla Wrap Gallery",
+   "kind": "product",
+   "category": "personal-assistants",
+   "categoryName": "AI assistant",
+   "url": "https://teslawrap.io/design",
+   "domain": null,
+   "pricing": "Free",
+   "tags": [
+    "AI",
+    "Efficiency"
+   ],
+   "listingUrl": "https://meetnewai.com/products/tesla-wrap-gallery",
+   "listingUrlZh": "https://meetnewai.com/zh/products/tesla-wrap-gallery",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "get-image-to-image",
+   "name": "Get Image To Image",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://getimagetoimage.com/",
+   "domain": "getimagetoimage.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/get-image-to-image",
+   "listingUrlZh": "https://meetnewai.com/zh/products/get-image-to-image",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "picmava",
+   "name": "Picmava",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://picmava.com/",
+   "domain": "picmava.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/picmava",
+   "listingUrlZh": "https://meetnewai.com/zh/products/picmava",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "bothbids",
+   "name": "BothBids",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://bothbids.com/",
+   "domain": "bothbids.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/bothbids",
+   "listingUrlZh": "https://meetnewai.com/zh/products/bothbids",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "underheard",
+   "name": "Underheard",
+   "kind": "product",
+   "category": "voice-tts",
+   "categoryName": "AI voice generator",
+   "url": "https://underheard.ai/research",
+   "domain": null,
+   "pricing": "Paid plans",
+   "tags": [
+    "Audio",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/underheard",
+   "listingUrlZh": "https://meetnewai.com/zh/products/underheard",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "vacantstage",
+   "name": "VacantStage",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://vacantstage.com/",
+   "domain": "vacantstage.com",
+   "pricing": "Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/vacantstage",
+   "listingUrlZh": "https://meetnewai.com/zh/products/vacantstage",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "oldphotolive-ai",
+   "name": "OldPhotoLive AI",
+   "kind": "product",
+   "category": "ai-video",
+   "categoryName": "AI video tools",
+   "url": "https://oldphotoliveai.com/",
+   "domain": "oldphotoliveai.com",
+   "pricing": "Paid plans",
+   "tags": [
+    "Video",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/oldphotolive-ai",
+   "listingUrlZh": "https://meetnewai.com/zh/products/oldphotolive-ai",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "socialmediascraper",
+   "name": "SocialMediaScraper",
+   "kind": "mcp",
+   "category": "mcp-web",
+   "categoryName": "Web, search and browser MCP servers",
+   "url": "https://socialmediascraper.org/",
+   "domain": "socialmediascraper.org",
+   "pricing": "Paid plans",
+   "tags": [
+    "MCP",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/socialmediascraper",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/socialmediascraper",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "govisit-tools",
+   "name": "GoVisit Tools",
+   "kind": "mcp",
+   "category": "mcp-web",
+   "categoryName": "Web, search and browser MCP servers",
+   "url": "https://govisit.ai/",
+   "domain": "govisit.ai",
+   "pricing": "Free",
+   "tags": [
+    "MCP",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/govisit-tools",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/govisit-tools",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "wipe-ai-metadata",
+   "name": "Wipe AI Metadata",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://wipeaimetadata.com/",
+   "domain": "wipeaimetadata.com",
+   "pricing": "Free",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/wipe-ai-metadata",
+   "listingUrlZh": "https://meetnewai.com/zh/products/wipe-ai-metadata",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "howagedoilook",
+   "name": "HowAgeDoILook",
+   "kind": "product",
+   "category": "personal-assistants",
+   "categoryName": "AI assistant",
+   "url": "https://howagedoilook.com/",
+   "domain": "howagedoilook.com",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "AI",
+    "Efficiency"
+   ],
+   "listingUrl": "https://meetnewai.com/products/howagedoilook",
+   "listingUrlZh": "https://meetnewai.com/zh/products/howagedoilook",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "musikalis",
+   "name": "Musikalis",
+   "kind": "product",
+   "category": "ai-video",
+   "categoryName": "AI video tools",
+   "url": "https://musikalis.com/ai-music-video",
+   "domain": null,
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Video",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/musikalis",
+   "listingUrlZh": "https://meetnewai.com/zh/products/musikalis",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "ghostdrape",
+   "name": "GhostDrape",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://ghostdrape.com/",
+   "domain": "ghostdrape.com",
+   "pricing": "Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/ghostdrape",
+   "listingUrlZh": "https://meetnewai.com/zh/products/ghostdrape",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "decorviz",
+   "name": "DecorViz",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://decorviz.ai/",
+   "domain": "decorviz.ai",
+   "pricing": "Free trial",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/decorviz",
+   "listingUrlZh": "https://meetnewai.com/zh/products/decorviz",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "photo-enhancer",
+   "name": "Photo Enhancer",
+   "kind": "product",
+   "category": "ai-image",
+   "categoryName": "AI image generator",
+   "url": "https://photo-enhancer.net/",
+   "domain": "photo-enhancer.net",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "Image",
+    "AI"
+   ],
+   "listingUrl": "https://meetnewai.com/products/photo-enhancer",
+   "listingUrlZh": "https://meetnewai.com/zh/products/photo-enhancer",
+   "verified": "2026-12-13"
+  },
+  {
+   "slug": "notfair",
+   "name": "NotFair",
+   "kind": "mcp",
+   "category": "mcp-web",
+   "categoryName": "Web, search and browser MCP servers",
+   "url": "https://notfair.co/",
+   "domain": "notfair.co",
+   "pricing": "Free plan · Paid plans",
+   "tags": [
+    "MCP",
+    "Developer tools"
+   ],
+   "listingUrl": "https://meetnewai.com/mcp/notfair",
+   "listingUrlZh": "https://meetnewai.com/zh/mcp/notfair",
+   "verified": "2026-12-13"
   }
  ]
 }
