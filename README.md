@@ -2,6 +2,12 @@
 
 # MeetNewAI Open Datasets
 
+[![MeetNewAI](https://img.shields.io/badge/MeetNewAI-meetnewai.com-111827?style=flat-square)](https://meetnewai.com)
+[![Hugging Face LLM Pricing](https://img.shields.io/badge/HuggingFace-LLM_API_Pricing-F59E0B?style=flat-square)](https://huggingface.co/datasets/jqzdev/meetnewai-llm-api-pricing)
+[![Hugging Face AI Catalog](https://img.shields.io/badge/HuggingFace-AI_Tools_Catalog-F59E0B?style=flat-square)](https://huggingface.co/datasets/jqzdev/meetnewai-ai-tools-catalog)
+[![Context7](https://img.shields.io/badge/Context7-Indexed-059669?style=flat-square)](https://context7.com/meetnewai/data)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-3B82F6?style=flat-square)](LICENSE)
+
 Open datasets published and maintained by [MeetNewAI](https://meetnewai.com):
 
 1. **AI Tools, Games, MCP Servers & Agent Skills Directory** (`latest.json`, `listings.jsonl`, `listings.csv`, `snapshots/`) — weekly verified snapshots of **607** listings (**442** products, **82** browser AI games, **59** MCP servers, **24** agent skills).
