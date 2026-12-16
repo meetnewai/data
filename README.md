@@ -44,6 +44,25 @@ Top level of `latest.json`: `version`, `name`, `provider` (`meetnewai`), `descri
 | `listingUrlZh` | string | MeetNewAI page (Chinese) |
 | `verified` | string `YYYY-MM-DD` | Last check on the official site |
 
+## Find the most recently checked MCP servers
+
+Run this Python 3 example from the repository root to build a bilingual shortlist. It uses each listing’s `verified` date, so a new weekly export can still surface servers last checked in an earlier week.
+
+```python
+import json
+from pathlib import Path
+
+snapshot = json.loads(Path("latest.json").read_text(encoding="utf-8"))
+servers = [item for item in snapshot["items"] if item["kind"] == "mcp"]
+latest_check = max((server["verified"] for server in servers), default=None)
+shortlist = [server for server in servers if server["verified"] == latest_check]
+print("Last checked", latest_check, "Servers", len(shortlist))
+for server in sorted(shortlist, key=lambda row: row["name"].casefold()):
+    print(server["name"], server["listingUrl"], server["listingUrlZh"])
+```
+
+The December 16, 2026 snapshot includes 59 MCP servers. The latest check covered 16 of them on December 13. Use `url` for the provider’s site and `listingUrl` or `listingUrlZh` for the corresponding MeetNewAI profile.
+
 ## What Is Excluded
 
 - **Codex Radar (`codexradar`)**: Used on `meetnewai.com` with permission (attribution only) and **strictly excluded** from all files in this repository.
